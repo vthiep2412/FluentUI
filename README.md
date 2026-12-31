@@ -13,7 +13,7 @@
 You can load Fluent through a GitHub Release:
 
 ```lua
-local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
+local Fluent = loadstring(game:HttpGet("https://github.com/vthiep2412/FluentUI/releases/download/v1.1.0/main.lua"))()
 ```
 <br/>
 
